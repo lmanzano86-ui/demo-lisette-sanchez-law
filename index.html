@@ -63,14 +63,18 @@ nav a:hover{text-decoration:underline}
 .hero-grid{display:flex;gap:40px;align-items:stretch;flex-wrap:wrap}
 .hero-texto{flex:1 1 480px;min-width:0}
 .hero-texto .lema{font-family:var(--serif);font-style:italic;font-size:1.35rem;color:var(--marino-suave);margin:18px 0}
-.hero-panel{flex:0 1 360px;background:var(--marino);color:var(--fondo);border-radius:6px;padding:28px;min-width:280px}
-.hero-panel img{width:84px;height:84px;border-radius:6px;background:var(--fondo)}
-.hero-panel h2{color:var(--fondo);font-size:1.4rem;margin:16px 0 10px}
-.hero-panel p{color:var(--marino-claro);font-size:.97rem}
-.hero-panel ul{list-style:none;margin:14px 0;padding:0}
-.hero-panel li{padding:8px 0;border-top:1px solid var(--marino-suave);font-size:.95rem}
-.hero-panel .btn-accion{margin-top:10px;width:100%;text-align:center}
-.hero-panel .hero-foto{display:block;width:100%;height:auto;aspect-ratio:534/800;object-fit:contain;background:var(--marino);margin:0 0 20px;border:1px solid var(--marino-suave);border-radius:6px}
+.banda-lisette{background:var(--marino);color:var(--fondo);margin-top:44px;padding:28px 0}
+.banda-lisette-in{display:flex;gap:32px;align-items:center}
+.banda-foto{flex:0 0 auto;min-width:0}
+.banda-lisette .hero-foto{display:block;height:210px;width:auto;max-width:100%;aspect-ratio:534/800;object-fit:contain;background:var(--marino);border:1px solid var(--marino-suave);border-radius:6px}
+.banda-identidad{flex:1 1 260px;min-width:0}
+.banda-identidad img{width:64px;height:64px;border-radius:6px;background:var(--fondo)}
+.banda-identidad h2{color:var(--fondo);font-size:1.4rem;margin:12px 0 8px}
+.banda-identidad p{color:var(--marino-claro);font-size:.97rem;margin:0}
+.banda-identidad .btn-accion{margin-top:16px}
+.banda-creds{flex:2 1 400px;min-width:0}
+.banda-creds ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+.banda-creds li{padding:10px 0;border-top:1px solid var(--marino-suave);font-size:.95rem}
 .foto-historia{display:block;width:100%;height:480px;object-fit:cover;object-position:top center;border-radius:6px;margin-bottom:20px}
 .pie-foto{font-size:.88rem;color:var(--texto-suave);margin-top:8px}
 .banda-marino .pie-foto{color:var(--marino-claro)}
@@ -143,7 +147,10 @@ footer li{padding:4px 0}
   h1{font-size:2rem}
   h2{font-size:1.6rem}
   section{padding:44px 0}
-  .hero-panel{flex:1 1 100%}
+  .banda-lisette-in{flex-direction:column;align-items:flex-start;gap:20px}
+  .banda-lisette .hero-foto{height:220px}
+  .banda-creds{flex:1 1 auto;width:100%}
+  .banda-creds ul{grid-template-columns:1fr}
   nav{margin-left:0}
 }
 </style>
@@ -183,20 +190,28 @@ footer li{padding:4px 0}
       </p>
       <p><a href="#servicios" data-es="Ver los servicios de inmigración ↓" data-en="See immigration services ↓">Ver los servicios de inmigración ↓</a></p>
     </div>
-    <aside class="hero-panel">
-      <img class="hero-foto" src="imgs/lisette-hero.webp" alt="Retrato de la abogada Lisette Sánchez con blazer azul" data-alt-es="Retrato de la abogada Lisette Sánchez con blazer azul" data-alt-en="Portrait of attorney Lisette Sánchez in a blue blazer" width="534" height="800" fetchpriority="high">
-      <img src="imgs/logo-ls.webp" alt="Logo de Lisette Sanchez Law, PA" width="84" height="84">
-      <h2 data-es="Lisette Sánchez, Esq." data-en="Lisette Sánchez, Esq.">Lisette Sánchez, Esq.</h2>
-      <p data-es="Fundadora de la firma. Su caso lo evalúa una abogada licenciada, no un notario ni un preparador." data-en="Firm founder. Your case is evaluated by a licensed attorney — not a notario or a document preparer.">Fundadora de la firma. Su caso lo evalúa una abogada licenciada, no un notario ni un preparador.</p>
-      <ul>
-        <li data-es="Florida Bar n.º 116063 · Admitida en 2015 · Sin historial disciplinario" data-en="Florida Bar No. 116063 · Admitted 2015 · No disciplinary history">Florida Bar n.º 116063 · Admitida en 2015 · Sin historial disciplinario</li>
-        <li data-es="Juris Doctor cum laude, 2011 · También licenciada en Puerto Rico" data-en="Juris Doctor cum laude, 2011 · Also licensed in Puerto Rico">Juris Doctor cum laude, 2011 · También licenciada en Puerto Rico</li>
-        <li data-es="Comité contra la práctica no autorizada (UPL) de AILA Central Florida" data-en="UPL Committee (unauthorized practice of law), AILA Central Florida Chapter">Comité contra la práctica no autorizada (UPL) de AILA Central Florida</li>
-        <li data-es="Consulta: $100 por 1 hora, en persona o por internet" data-en="Consultation: $100 for 1 hour, in person or online">Consulta: $100 por 1 hora, en persona o por internet</li>
-      </ul>
-      <a class="btn-accion" href="https://citaspro.newageprosystem.com" target="_blank" rel="noopener" data-es="Reservar consulta" data-en="Book a consultation">Reservar consulta</a>
-    </aside>
   </div>
+  <aside class="banda-lisette">
+    <div class="wrap banda-lisette-in">
+      <div class="banda-foto">
+        <img class="hero-foto" src="imgs/lisette-hero.webp" alt="Retrato de la abogada Lisette Sánchez con blazer azul" data-alt-es="Retrato de la abogada Lisette Sánchez con blazer azul" data-alt-en="Portrait of attorney Lisette Sánchez in a blue blazer" width="534" height="800" fetchpriority="high">
+      </div>
+      <div class="banda-identidad">
+        <img src="imgs/logo-ls.webp" alt="Logo de Lisette Sanchez Law, PA" width="64" height="64">
+        <h2 data-es="Lisette Sánchez, Esq." data-en="Lisette Sánchez, Esq.">Lisette Sánchez, Esq.</h2>
+        <p data-es="Fundadora de la firma. Su caso lo evalúa una abogada licenciada, no un notario ni un preparador." data-en="Firm founder. Your case is evaluated by a licensed attorney — not a notario or a document preparer.">Fundadora de la firma. Su caso lo evalúa una abogada licenciada, no un notario ni un preparador.</p>
+        <a class="btn-accion" href="https://citaspro.newageprosystem.com" target="_blank" rel="noopener" data-es="Reservar consulta" data-en="Book a consultation">Reservar consulta</a>
+      </div>
+      <div class="banda-creds">
+        <ul>
+          <li data-es="Florida Bar n.º 116063 · Admitida en 2015 · Sin historial disciplinario" data-en="Florida Bar No. 116063 · Admitted 2015 · No disciplinary history">Florida Bar n.º 116063 · Admitida en 2015 · Sin historial disciplinario</li>
+          <li data-es="Juris Doctor cum laude, 2011 · También licenciada en Puerto Rico" data-en="Juris Doctor cum laude, 2011 · Also licensed in Puerto Rico">Juris Doctor cum laude, 2011 · También licenciada en Puerto Rico</li>
+          <li data-es="Comité contra la práctica no autorizada (UPL) de AILA Central Florida" data-en="UPL Committee (unauthorized practice of law), AILA Central Florida Chapter">Comité contra la práctica no autorizada (UPL) de AILA Central Florida</li>
+          <li data-es="Consulta: $100 por 1 hora, en persona o por internet" data-en="Consultation: $100 for 1 hour, in person or online">Consulta: $100 por 1 hora, en persona o por internet</li>
+        </ul>
+      </div>
+    </div>
+  </aside>
 </div>
 <div class="wrap"><p class="prensa" data-es="Citada como experta en inmigración por Tampa Bay Times · Orlando Sentinel · Tampa Style Magazine" data-en="Quoted as an immigration expert by the Tampa Bay Times · Orlando Sentinel · Tampa Style Magazine">Citada como experta en inmigración por <b>Tampa Bay Times</b> · <b>Orlando Sentinel</b> · <b>Tampa Style Magazine</b></p></div>
 
